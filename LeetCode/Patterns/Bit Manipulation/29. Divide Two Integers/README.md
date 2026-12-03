@@ -8,8 +8,8 @@
 Math, Bit Manipulation
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
-- **Memory:** 42 MB
+- **Runtime:** 69 ms
+- **Memory:** 42.3 MB
 
 ---
 
