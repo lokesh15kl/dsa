@@ -8,8 +8,8 @@
 Array, Backtracking, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 4 ms
-- **Memory:** 46 MB
+- **Runtime:** 3 ms
+- **Memory:** 46.4 MB
 
 ---
 
