@@ -9,7 +9,7 @@ Array, Math, Matrix
 
 ### 🚀 Performance
 - **Runtime:** 0 ms
-- **Memory:** 43.1 MB
+- **Memory:** 43.3 MB
 
 ---
 
