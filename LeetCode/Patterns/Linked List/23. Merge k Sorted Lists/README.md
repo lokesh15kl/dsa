@@ -9,7 +9,7 @@ Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament S
 
 ### 🚀 Performance
 - **Runtime:** 1 ms
-- **Memory:** 47.1 MB
+- **Memory:** 46.6 MB
 
 ---
 
