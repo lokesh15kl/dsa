@@ -8,8 +8,8 @@
 Array, Hash Table, Matrix
 
 ### 🚀 Performance
-- **Runtime:** 4 ms
-- **Memory:** 46.1 MB
+- **Runtime:** 3 ms
+- **Memory:** 46 MB
 
 ---
 
