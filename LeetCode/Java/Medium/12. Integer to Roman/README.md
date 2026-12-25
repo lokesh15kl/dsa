@@ -8,8 +8,8 @@
 Hash Table, Math, String
 
 ### 🚀 Performance
-- **Runtime:** 13 ms
-- **Memory:** 52.3 MB
+- **Runtime:** 15 ms
+- **Memory:** 51.9 MB
 
 ---
 
